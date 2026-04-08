@@ -1,0 +1,58 @@
+# 1. Operator Aritmatika
+print("1. Operator Aritmatika")
+apel = 12
+teman = 4
+
+# Pembagian apel
+apel_per_teman = apel / teman
+print("Setiap teman mendapat:", apel_per_teman, "apel")
+
+# Penambahan apel
+apel += 8
+print("Total apel Budi sekarang:", apel)
+print()
+
+# 2. Operator Perbandingan
+print("2. Operator Perbandingan")
+siti = 160
+andi = 165
+
+if andi > siti:
+    print("Andi lebih tinggi dari Siti")
+elif andi < siti:
+    print("Siti lebih tinggi dari Andi")
+else:
+    print("Tinggi mereka sama")
+print()
+
+# 3. Operator Logika
+print("3. Operator Logika")
+cuaca_cerah = True
+pr_selesai = True
+
+bisa_bermain = cuaca_cerah and pr_selesai
+
+if bisa_bermain:
+    print("Budi bisa bermain di luar")
+else:
+    print("Budi tidak bisa bermain di luar")
+print()
+
+# 4. Operator Bitwise
+print("4. Operator Bitwise")
+a = 6   # 0110
+b = 3   # 0011
+
+print("AND  :", a & b)   # 0010 = 2
+print("OR   :", a | b)   # 0111 = 7
+print("XOR  :", a ^ b)   # 0101 = 5
+print()
+
+# 5. Operator Penugasan
+print("5. Operator Penugasan")
+saldo = 50000
+
+saldo += 20000  # isi ulang
+saldo -= 30000  # beli paket
+
+print("Sisa saldo pulsa:", saldo)
